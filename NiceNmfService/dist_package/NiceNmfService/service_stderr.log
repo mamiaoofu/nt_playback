@@ -1,0 +1,216 @@
+Traceback (most recent call last):
+  File "<frozen __main__>", line 3, in <module>
+  File "<frozen server>", line 425, in <module>
+  File "<frozen server>", line 421, in main
+  File "socketserver.py", line 235, in serve_forever
+  File "selectors.py", line 323, in select
+  File "selectors.py", line 314, in _select
+KeyboardInterrupt
+[PYI-34424:ERROR] Failed to execute script 'server' due to unhandled exception!
+Traceback (most recent call last):
+  File "<frozen __main__>", line 3, in <module>
+  File "<frozen server>", line 425, in <module>
+  File "<frozen server>", line 421, in main
+  File "socketserver.py", line 235, in serve_forever
+  File "selectors.py", line 323, in select
+  File "selectors.py", line 314, in _select
+KeyboardInterrupt
+[PYI-27396:ERROR] Failed to execute script 'server' due to unhandled exception!
+Traceback (most recent call last):
+  File "<frozen __main__>", line 3, in <module>
+  File "<frozen server>", line 425, in <module>
+  File "<frozen server>", line 421, in main
+  File "socketserver.py", line 235, in serve_forever
+  File "selectors.py", line 323, in select
+  File "selectors.py", line 314, in _select
+KeyboardInterrupt
+[PYI-35752:ERROR] Failed to execute script 'server' due to unhandled exception!
+Traceback (most recent call last):
+  File "<frozen __main__>", line 3, in <module>
+  File "<frozen server>", line 425, in <module>
+  File "<frozen server>", line 421, in main
+  File "socketserver.py", line 235, in serve_forever
+  File "selectors.py", line 323, in select
+  File "selectors.py", line 314, in _select
+KeyboardInterrupt
+[PYI-8172:ERROR] Failed to execute script 'server' due to unhandled exception!
+Traceback (most recent call last):
+  File "<frozen __main__>", line 3, in <module>
+  File "<frozen server>", line 425, in <module>
+  File "<frozen server>", line 421, in main
+  File "socketserver.py", line 235, in serve_forever
+  File "selectors.py", line 323, in select
+  File "selectors.py", line 314, in _select
+KeyboardInterrupt
+[PYI-8028:ERROR] Failed to execute script 'server' due to unhandled exception!
+Traceback (most recent call last):
+  File "<frozen __main__>", line 3, in <module>
+  File "<frozen server>", line 425, in <module>
+  File "<frozen server>", line 421, in main
+  File "socketserver.py", line 235, in serve_forever
+  File "selectors.py", line 323, in select
+  File "selectors.py", line 314, in _select
+KeyboardInterrupt
+[PYI-7060:ERROR] Failed to execute script 'server' due to unhandled exception!
+Traceback (most recent call last):
+  File "<frozen __main__>", line 3, in <module>
+  File "<frozen server>", line 425, in <module>
+  File "<frozen server>", line 421, in main
+  File "socketserver.py", line 235, in serve_forever
+  File "selectors.py", line 323, in select
+  File "selectors.py", line 314, in _select
+KeyboardInterrupt
+[PYI-7056:ERROR] Failed to execute script 'server' due to unhandled exception!
+Traceback (most recent call last):
+  File "<frozen __main__>", line 3, in <module>
+  File "<frozen server>", line 425, in <module>
+  File "<frozen server>", line 421, in main
+  File "socketserver.py", line 235, in serve_forever
+  File "selectors.py", line 323, in select
+  File "selectors.py", line 314, in _select
+KeyboardInterrupt
+[PYI-7932:ERROR] Failed to execute script 'server' due to unhandled exception!
+Traceback (most recent call last):
+  File "<frozen __main__>", line 3, in <module>
+  File "<frozen server>", line 425, in <module>
+  File "<frozen server>", line 421, in main
+  File "socketserver.py", line 235, in serve_forever
+  File "selectors.py", line 323, in select
+  File "selectors.py", line 314, in _select
+KeyboardInterrupt
+[PYI-8764:ERROR] Failed to execute script 'server' due to unhandled exception!
+Traceback (most recent call last):
+  File "<frozen __main__>", line 3, in <module>
+  File "<frozen server>", line 425, in <module>
+  File "<frozen server>", line 421, in main
+  File "socketserver.py", line 235, in serve_forever
+  File "selectors.py", line 323, in select
+  File "selectors.py", line 314, in _select
+KeyboardInterrupt
+[PYI-6204:ERROR] Failed to execute script 'server' due to unhandled exception!
+Traceback (most recent call last):
+  File "<frozen __main__>", line 3, in <module>
+  File "<frozen server>", line 425, in <module>
+  File "<frozen server>", line 421, in main
+  File "socketserver.py", line 235, in serve_forever
+  File "selectors.py", line 323, in select
+  File "selectors.py", line 314, in _select
+KeyboardInterrupt
+[PYI-7128:ERROR] Failed to execute script 'server' due to unhandled exception!
+Traceback (most recent call last):
+  File "<frozen __main__>", line 3, in <module>
+  File "<frozen server>", line 425, in <module>
+  File "<frozen server>", line 421, in main
+  File "socketserver.py", line 235, in serve_forever
+  File "selectors.py", line 323, in select
+  File "selectors.py", line 314, in _select
+KeyboardInterrupt
+[PYI-7932:ERROR] Failed to execute script 'server' due to unhandled exception!
+Traceback (most recent call last):
+  File "<frozen __main__>", line 3, in <module>
+  File "<frozen server>", line 425, in <module>
+  File "<frozen server>", line 421, in main
+  File "socketserver.py", line 235, in serve_forever
+  File "selectors.py", line 323, in select
+  File "selectors.py", line 314, in _select
+KeyboardInterrupt
+[PYI-8016:ERROR] Failed to execute script 'server' due to unhandled exception!
+Traceback (most recent call last):
+  File "<frozen __main__>", line 3, in <module>
+  File "<frozen server>", line 425, in <module>
+  File "<frozen server>", line 421, in main
+  File "socketserver.py", line 235, in serve_forever
+  File "selectors.py", line 323, in select
+  File "selectors.py", line 314, in _select
+KeyboardInterrupt
+[PYI-7572:ERROR] Failed to execute script 'server' due to unhandled exception!
+Traceback (most recent call last):
+  File "<frozen __main__>", line 3, in <module>
+  File "<frozen server>", line 425, in <module>
+  File "<frozen server>", line 421, in main
+  File "socketserver.py", line 235, in serve_forever
+  File "selectors.py", line 323, in select
+  File "selectors.py", line 314, in _select
+KeyboardInterrupt
+[PYI-7476:ERROR] Failed to execute script 'server' due to unhandled exception!
+Traceback (most recent call last):
+  File "<frozen __main__>", line 3, in <module>
+  File "<frozen server>", line 425, in <module>
+  File "<frozen server>", line 421, in main
+  File "socketserver.py", line 235, in serve_forever
+  File "selectors.py", line 323, in select
+  File "selectors.py", line 314, in _select
+KeyboardInterrupt
+[PYI-8092:ERROR] Failed to execute script 'server' due to unhandled exception!
+Traceback (most recent call last):
+  File "<frozen __main__>", line 3, in <module>
+  File "<frozen server>", line 425, in <module>
+  File "<frozen server>", line 421, in main
+  File "socketserver.py", line 235, in serve_forever
+  File "selectors.py", line 323, in select
+  File "selectors.py", line 314, in _select
+KeyboardInterrupt
+[PYI-8036:ERROR] Failed to execute script 'server' due to unhandled exception!
+Traceback (most recent call last):
+  File "<frozen __main__>", line 3, in <module>
+  File "<frozen server>", line 425, in <module>
+  File "<frozen server>", line 421, in main
+  File "socketserver.py", line 235, in serve_forever
+  File "selectors.py", line 323, in select
+  File "selectors.py", line 314, in _select
+KeyboardInterrupt
+[PYI-7848:ERROR] Failed to execute script 'server' due to unhandled exception!
+Traceback (most recent call last):
+  File "<frozen __main__>", line 3, in <module>
+  File "<frozen server>", line 425, in <module>
+  File "<frozen server>", line 421, in main
+  File "socketserver.py", line 235, in serve_forever
+  File "selectors.py", line 323, in select
+  File "selectors.py", line 314, in _select
+KeyboardInterrupt
+[PYI-8128:ERROR] Failed to execute script 'server' due to unhandled exception!
+Traceback (most recent call last):
+  File "<frozen __main__>", line 3, in <module>
+  File "<frozen server>", line 425, in <module>
+  File "<frozen server>", line 421, in main
+  File "socketserver.py", line 235, in serve_forever
+  File "selectors.py", line 323, in select
+  File "selectors.py", line 314, in _select
+KeyboardInterrupt
+[PYI-7840:ERROR] Failed to execute script 'server' due to unhandled exception!
+Traceback (most recent call last):
+  File "<frozen __main__>", line 3, in <module>
+  File "<frozen server>", line 425, in <module>
+  File "<frozen server>", line 421, in main
+  File "socketserver.py", line 235, in serve_forever
+  File "selectors.py", line 323, in select
+  File "selectors.py", line 314, in _select
+KeyboardInterrupt
+[PYI-5996:ERROR] Failed to execute script 'server' due to unhandled exception!
+Traceback (most recent call last):
+  File "<frozen __main__>", line 3, in <module>
+  File "<frozen server>", line 425, in <module>
+  File "<frozen server>", line 421, in main
+  File "socketserver.py", line 235, in serve_forever
+  File "selectors.py", line 323, in select
+  File "selectors.py", line 314, in _select
+KeyboardInterrupt
+[PYI-6628:ERROR] Failed to execute script 'server' due to unhandled exception!
+Traceback (most recent call last):
+  File "<frozen __main__>", line 3, in <module>
+  File "<frozen server>", line 425, in <module>
+  File "<frozen server>", line 421, in main
+  File "socketserver.py", line 235, in serve_forever
+  File "selectors.py", line 323, in select
+  File "selectors.py", line 314, in _select
+KeyboardInterrupt
+[PYI-8236:ERROR] Failed to execute script 'server' due to unhandled exception!
+Traceback (most recent call last):
+  File "<frozen __main__>", line 3, in <module>
+  File "<frozen server>", line 425, in <module>
+  File "<frozen server>", line 421, in main
+  File "socketserver.py", line 235, in serve_forever
+  File "selectors.py", line 323, in select
+  File "selectors.py", line 314, in _select
+KeyboardInterrupt
+[PYI-7972:ERROR] Failed to execute script 'server' due to unhandled exception!
