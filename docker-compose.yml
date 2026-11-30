@@ -20,7 +20,7 @@ services:
       # Mapping from Windows host path -> container mount point
       - HOST_TO_CONTAINER_MAPPINGS={"C:\\Recordings\\Music":"/recordings"}
     ports:
-      - "8080:8080"
+      - "6000:8080"
     restart: always
     depends_on:
       - redis
@@ -42,6 +42,20 @@ services:
     image: redis:6-alpine
     restart: unless-stopped
     # no volumes/networks required for simple dev setup
+
+  nginx:
+    image: nginx:1.25-alpine
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx/nginx.docker.conf:/etc/nginx/nginx.conf:ro
+      - ./backend/cert.pem:/etc/nginx/ssl/cert.pem:ro
+      - ./backend/key.pem:/etc/nginx/ssl/key.pem:ro
+    depends_on:
+      - backend
+      - frontend
+    restart: always
 
 volumes:
   frontend_node_modules:
